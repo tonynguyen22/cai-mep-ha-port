@@ -3,179 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a3244">
-  <meta name="description" content="Cảng Cái Mép Hạ giới thiệu dịch vụ xếp dỡ tàu biển, lưu bãi container và giao nhận bằng sà lan.">
-  <title>Cảng Cái Mép Hạ | Dịch vụ cảng container</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script defer src="main.js?v=2"></script>
+  <meta name="theme-color" content="#fcfbf8">
+  <meta name="description" content="Cảng Cái Mép Hạ cung cấp dịch vụ xếp dỡ, lưu bãi và giao nhận container giữa tàu biển, sà lan và xe đầu kéo.">
+  <title>Cảng Cái Mép Hạ | Cảng tổng hợp và container</title>
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body id="dau-trang">
   <a class="skip" href="#noi-dung">Đến nội dung chính</a>
-  <header>
-    <div class="wrap header-inner">
+  <header class="masthead">
+    <div class="frame header-inner">
       <a class="brand" href="#dau-trang" aria-label="Cảng Cái Mép Hạ, về đầu trang">
         <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
-        <span class="brand-name">CÁI MÉP HẠ<small>CAI MEP HA PORT</small></span>
+        <span>CÁI MÉP HẠ<small>CAI MEP HA PORT</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-controls="dieu-huong" aria-expanded="false" hidden><span aria-hidden="true">☰</span> Menu</button>
-      <nav id="dieu-huong" aria-label="Điều hướng chính">
-        <a href="#dich-vu">Dịch vụ cảng</a>
-        <a href="#ha-tang">Hạ tầng</a>
-        <a href="#lich-tau">Lịch tàu minh họa</a>
-        <a class="nav-guide" href="#huong-dan">Hướng dẫn giao nhận <span aria-hidden="true">↓</span></a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#ve-cang">Về cảng</a><a href="#dich-vu">Dịch vụ</a><a href="#ket-noi">Kết nối vận tải</a>
       </nav>
     </div>
   </header>
   <main id="noi-dung">
-    <section id="gioi-thieu" class="hero" aria-labelledby="ten-cang">
-      <img class="hero-image" src="assets/ben_cang.jpg" alt="" width="1720" height="1147" fetchpriority="high">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Cảng tổng hợp và container</p>
-          <h1 id="ten-cang">Cảng<br>Cái Mép Hạ</h1>
-          <p class="intro">Chúng tôi kết nối tàu biển, sà lan và xe đầu kéo qua các dịch vụ xếp dỡ, lưu bãi và giao nhận container.</p>
-          <a class="cta" href="#dich-vu">Khám phá dịch vụ <span aria-hidden="true">↓</span></a>
+    <section class="frame introduction" id="ve-cang" aria-labelledby="port-title">
+      <div class="intro-row">
+        <div>
+          <p class="descriptor">Cảng tổng hợp và container</p>
+          <h1 id="port-title">Cảng Cái Mép Hạ</h1>
         </div>
+        <p class="lead">Tại Cái Mép Hạ, chúng tôi xếp dỡ và lưu bãi container, kết nối tàu biển với mạng vận tải đường bộ và đường thủy nội địa.</p>
       </div>
-      <small class="photo-note">Ảnh minh họa</small>
+      <figure class="cover">
+        <img src="assets/bai_hang_singapore.jpg" width="1920" height="1280" alt="Nhìn thẳng xuống các dãy container và cẩu bãi tại một cảng ở Singapore." fetchpriority="high">
+        <figcaption>Ảnh minh họa <span aria-hidden="true">/</span> Bãi container tại Singapore</figcaption>
+      </figure>
     </section>
 
-    <nav class="quick-links" aria-label="Tiện ích khách hàng">
-      <div class="wrap quick-grid">
-        <a href="#lich-tau"><span><small>Hãng tàu</small><b>Lịch tàu minh họa</b></span><i aria-hidden="true">→</i></a>
-        <a href="#huong-dan"><span><small>Chủ hàng &amp; nhà xe</small><b>Hướng dẫn giao nhận</b></span><i aria-hidden="true">→</i></a>
-        <a href="#quy-doi"><span><small>Lập kế hoạch lô hàng</small><b>Quy đổi container sang TEU</b></span><i aria-hidden="true">→</i></a>
-      </div>
-    </nav>
-
-    <section class="wrap section" id="dich-vu" aria-labelledby="services-title">
-      <div class="section-top">
-        <h2 id="services-title">Dịch vụ cảng</h2>
-        <p>Hãng tàu xếp dỡ hàng tại bến. Chủ hàng có thể giao container xuất hoặc nhận container nhập bằng xe đầu kéo hay sà lan.</p>
-      </div>
-      <div class="service-grid">
-        <article>
-          <img src="assets/xep_do.jpg" width="850" height="567" loading="lazy" alt="Minh họa container được xếp dỡ tại bến tàu.">
-          <h3>Xếp dỡ tàu biển</h3>
-          <p>Cẩu bờ dỡ container nhập từ tàu xuống cầu bến. Theo chiều ngược lại, container xuất được đưa từ bãi ra bến và xếp lên đúng chuyến.</p>
-          <details class="service-detail"><summary>Phối hợp với hãng tàu</summary><p>Hãng tàu cung cấp danh sách container và kế hoạch xếp dỡ theo chuyến. Đội khai thác đối chiếu số container trong quá trình làm hàng để hãng tàu kiểm tra sản lượng đã bàn giao.</p></details>
-        </article>
-        <article>
-          <img src="assets/bai_container.jpg" width="850" height="561" loading="lazy" alt="Minh họa bãi container và tuyến cầu bến nhìn từ trên cao.">
-          <h3>Lưu bãi và giao nhận</h3>
-          <p>Bãi tiếp nhận container xuất chờ xếp tàu và giữ container nhập chờ giao. Khi xe đến, cẩu bãi nâng hạ container theo thông tin giao nhận.</p>
-          <details class="service-detail"><summary>Khi bàn giao cho nhà xe</summary><p>Nhà xe đối chiếu số container, tình trạng vỏ và số niêm phong nếu có. Phiếu giao nhận thiết bị (EIR) ghi lại tình trạng container tại thời điểm bàn giao.</p></details>
-        </article>
-        <article>
-          <img src="assets/sa_lan.jpg" width="850" height="566" loading="lazy" alt="Minh họa sà lan chở container trên sông.">
-          <h3>Giao nhận bằng sà lan</h3>
-          <p>Sà lan gom container xuất từ các điểm nội địa về cảng và nhận container nhập cho chặng đường sông. Hàng được chuyển qua bến và bãi theo chuyến nối tiếp.</p>
-          <details class="service-detail"><summary>Khi chuyển tiếp giữa hai chuyến</summary><p>Đơn vị vận tải thủy đối chiếu danh sách container với chuyến sà lan và chuyến tàu biển tương ứng. Với hàng xuất, cần kiểm tra thời điểm sà lan đến so với hạn nhận hàng của chuyến tàu biển.</p></details>
-        </article>
-      </div>
-    </section>
-
-    <section class="facilities" id="ha-tang" aria-labelledby="facilities-title">
-      <div class="wrap section facility-inner">
-        <div class="facility-heading">
-          <h2 id="facilities-title">Hạ tầng và thiết bị</h2>
-          <p>Một container nhập đi từ vị trí xếp trên tàu ra cổng cảng qua cầu bến, xe đầu kéo và bãi giao nhận.</p>
-        </div>
-        <dl class="facility-list">
-          <div><dt>Cầu bến và cẩu bờ</dt><dd>Tàu cập cầu để cẩu bờ chuyển container giữa tàu và phương tiện vận chuyển trên bến.</dd></div>
-          <div><dt>Xe đầu kéo nội bộ</dt><dd>Đưa container từ chân cẩu bờ vào ô bãi được chỉ định, hoặc đưa container từ bãi ra bến để xếp tàu.</dd></div>
-          <div><dt>Bãi và cẩu bãi</dt><dd>Container được bố trí theo vị trí lưu giữ và chuyến giao nhận. Cẩu bãi lấy đúng container để đặt lên xe.</dd></div>
-          <div><dt>Cổng giao nhận</dt><dd>Nơi kiểm tra thông tin phương tiện, lệnh giao nhận và số container khi xe đi vào hoặc rời cảng.</dd></div>
+    <section class="frame services" id="dich-vu" aria-labelledby="service-title">
+      <div class="service-content">
+        <h2 id="service-title">Dịch vụ tại cảng</h2>
+        <dl class="services-list">
+          <div><dt>Xếp dỡ tàu biển</dt><dd>Cẩu bờ chuyển container từ tàu xuống bến và xếp container xuất lên tàu theo kế hoạch của từng chuyến.</dd></div>
+          <div><dt>Lưu bãi container</dt><dd>Bãi cảng tiếp nhận container xuất chờ xếp tàu và container nhập chờ giao. Xe đầu kéo nội bộ nối bãi với cầu bến.</dd></div>
+          <div><dt>Giao nhận hàng</dt><dd>Chủ hàng có thể giao hoặc nhận container qua cổng bằng xe đầu kéo, hoặc qua bến bằng sà lan.</dd></div>
         </dl>
       </div>
+      <figure class="quay">
+        <img src="assets/cau_ben_koper.jpg" width="1000" height="749" alt="Tàu container cập cầu dưới dãy cẩu bờ tại cảng Koper." loading="lazy">
+        <figcaption>Ảnh minh họa <span aria-hidden="true">/</span> Cầu bến tại Koper, Slovenia</figcaption>
+      </figure>
     </section>
 
-    <section class="wrap section schedule" id="lich-tau" aria-labelledby="schedule-title">
-      <div class="section-top">
-        <h2 id="schedule-title">Lịch tàu minh họa</h2>
-        <p id="schedule-note">Các chuyến và giờ dưới đây là giả định trong cùng một tuần, chỉ dùng để minh họa cách đọc lịch.</p>
-      </div>
-      <div class="schedule-bar">
-        <fieldset class="filters" id="trip-filters" hidden>
-          <legend class="sr-only">Lọc chuyến minh họa theo phương tiện</legend>
-          <label><input type="radio" name="trip-type" value="all" checked><span>Tất cả</span></label>
-          <label><input type="radio" name="trip-type" value="ship"><span>Tàu biển</span></label>
-          <label><input type="radio" name="trip-type" value="barge"><span>Sà lan</span></label>
-        </fieldset>
-        <span class="trip-count" id="trip-count" aria-live="polite">3 chuyến minh họa</span>
-      </div>
-      <table aria-describedby="schedule-note">
-        <caption class="sr-only">Hạn nhận hàng xuất, giờ dự kiến cập và rời bến của các chuyến minh họa</caption>
-        <thead><tr><th scope="col">Chuyến minh họa</th><th scope="col">Hạn nhận hàng xuất</th><th scope="col">Dự kiến cập bến</th><th scope="col">Dự kiến rời bến</th></tr></thead>
-        <tbody>
-          <tr data-type="ship"><th scope="row">Tàu biển mẫu A</th><td data-label="Hạn nhận hàng xuất">Thứ Hai · 18:00</td><td data-label="Dự kiến cập bến">Thứ Ba · 06:00</td><td data-label="Dự kiến rời bến">Thứ Ba · 18:00</td></tr>
-          <tr data-type="barge"><th scope="row">Sà lan mẫu B</th><td data-label="Hạn nhận hàng xuất">Thứ Tư · 07:00</td><td data-label="Dự kiến cập bến">Thứ Tư · 10:00</td><td data-label="Dự kiến rời bến">Thứ Tư · 13:00</td></tr>
-          <tr data-type="ship"><th scope="row">Tàu biển mẫu C</th><td data-label="Hạn nhận hàng xuất">Thứ Năm · 16:00</td><td data-label="Dự kiến cập bến">Thứ Sáu · 04:00</td><td data-label="Dự kiến rời bến">Thứ Sáu · 15:00</td></tr>
-        </tbody>
-      </table>
-      <p class="table-note"><strong>Hạn nhận hàng xuất</strong> là mốc để lên kế hoạch giao container. Mốc này có thể đến trước giờ tàu cập bến. Khi điều xe hoặc sà lan, hãy đối chiếu thời gian trên xác nhận đặt chỗ của hãng tàu.</p>
-    </section>
-
-    <section class="customer-section" id="huong-dan" aria-labelledby="guide-title">
-      <div class="wrap section customer-grid">
-        <div>
-          <h2 id="guide-title">Hướng dẫn giao nhận</h2>
-          <p class="section-intro">Chọn nghiệp vụ để xem thông tin cần chuẩn bị và đối chiếu khi bàn giao.</p>
-          <div class="guides">
-            <details open><summary>Giao container xuất bằng xe</summary>
-              <ol>
-                <li><strong>Trước khi điều xe.</strong> Đối chiếu xác nhận đặt chỗ (booking), chuyến tàu, nơi hạ container và hạn nhận hàng xuất.</li>
-                <li><strong>Khi đến cổng.</strong> Chuẩn bị thông tin giao container, số xe, số container và số niêm phong để đối chiếu.</li>
-                <li><strong>Sau khi hạ bãi.</strong> Kiểm tra số container trên phiếu giao nhận và lưu thông tin để theo dõi việc xếp tàu.</li>
-              </ol>
-            </details>
-            <details><summary>Nhận container nhập bằng xe</summary>
-              <ol>
-                <li><strong>Trước khi lấy hàng.</strong> Kiểm tra thông báo hàng đến, hiệu lực lệnh giao hàng và tình trạng giải phóng hàng trước khi bố trí phương tiện.</li>
-                <li><strong>Tại bãi.</strong> Đối chiếu số container với lệnh nhận hàng. Quan sát tình trạng vỏ và kiểm tra niêm phong nếu có.</li>
-                <li><strong>Trước khi ra cổng.</strong> Kiểm tra phiếu giao nhận. Nếu thấy sai lệch, báo cho bộ phận giao nhận ngay tại điểm bàn giao.</li>
-              </ol>
-            </details>
-            <details><summary>Chuyển container bằng sà lan</summary>
-              <ol>
-                <li><strong>Lập danh sách.</strong> Đối chiếu số container, kích cỡ, chiều giao nhận và chuyến nối tiếp.</li>
-                <li><strong>Ghép lịch.</strong> So sánh giờ dự kiến của sà lan với thời gian nhận hàng của chặng kế tiếp.</li>
-                <li><strong>Kết thúc chuyến.</strong> So khớp danh sách đã giao và đã nhận để phát hiện container còn chờ chuyển.</li>
-              </ol>
-            </details>
-          </div>
+    <section class="connections" id="ket-noi" aria-labelledby="connection-title">
+      <div class="frame connection-inner">
+        <div class="connection-copy">
+          <h2 id="connection-title">Kết nối vận tải</h2>
+          <p>Từ bãi cảng, container nhập có thể đi tiếp bằng sà lan hoặc xe đầu kéo. Với hàng xuất, hai phương thức này đưa container về cảng để xếp lên tàu biển.</p>
         </div>
-        <aside class="converter" id="quy-doi" aria-labelledby="calc-title">
-          <p class="tool-label">Lô hàng minh họa</p>
-          <h3 id="calc-title">Quy đổi container sang TEU</h3>
-          <p>TEU là đơn vị tương đương một container 20 feet. Một container 40 feet tương đương 2 TEU.</p>
-          <form id="teu-form" hidden novalidate>
-            <div class="calc-inputs">
-              <label for="qty20">Container 20 feet<input id="qty20" type="number" min="0" max="99999" step="1" inputmode="numeric" aria-describedby="calc-message" required value="8"></label>
-              <label for="qty40">Container 40 feet<input id="qty40" type="number" min="0" max="99999" step="1" inputmode="numeric" aria-describedby="calc-message" required value="6"></label>
+        <figure class="route">
+          <figcaption>Sơ đồ kết nối minh họa</figcaption>
+          <div class="route-map" role="img" aria-label="Tàu biển kết nối với cầu bến và bãi container Cái Mép Hạ. Từ cảng có hai nhánh vận tải hai chiều, bằng sà lan trên đường thủy nội địa và bằng xe đầu kéo trên đường bộ.">
+            <div class="route-node sea"><span>Tàu biển</span></div>
+            <div class="route-node terminal"><span>Cái Mép Hạ</span><small>Cầu bến và bãi</small></div>
+            <div class="branches">
+              <div class="route-node branch"><span>Sà lan</span><small>Đường thủy nội địa</small></div>
+              <div class="route-node branch"><span>Xe đầu kéo</span><small>Đường bộ</small></div>
             </div>
-            <div class="result"><span>Tổng quy đổi minh họa</span><output for="qty20 qty40" id="teu-result" aria-live="polite">20 TEU</output></div>
-            <p id="calc-message">8 × 1 + 6 × 2 = 20 TEU</p>
-            <button class="reset" type="reset">Khôi phục ví dụ</button>
-          </form>
-          <noscript><p class="calc-static">Ví dụ minh họa gồm 8 container 20 feet và 6 container 40 feet, tương đương 8 + 6 × 2 = 20 TEU.</p></noscript>
-        </aside>
+          </div>
+        </figure>
       </div>
     </section>
   </main>
   <footer>
-    <div class="wrap">
-      <div class="footer-row"><span>Cảng tổng hợp và container Cái Mép Hạ</span><a href="#dau-trang">Về đầu trang <span aria-hidden="true">↑</span></a></div>
-      <details>
-        <summary>Nguồn ảnh minh họa</summary>
+    <div class="frame footer-inner">
+      <strong>Cảng Cái Mép Hạ</strong>
+      <details class="credits">
+        <summary>Nguồn ảnh</summary>
         <ul>
-          <li>Ảnh bến cảng tại Rotterdam của Guilhem Vellut. <a href="https://commons.wikimedia.org/wiki/File:Container_crane_@_Container_terminal_@_Harbour_Tour_@_Spido_@_Rotterdam_(29935477614).jpg">Ảnh gốc</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
-          <li>Ảnh xếp dỡ tàu biển của Susanne Nilsson. <a href="https://commons.wikimedia.org/wiki/File:Running_the_Container_Crane_(17242856240).jpg">Ảnh gốc</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
-          <li>Ảnh cảng Miami của James R. Tourtellotte, thuộc phạm vi công cộng. <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg">Ảnh gốc</a></li>
-          <li>Ảnh sà lan trên sông Dương Tử của Hugh Llewelyn. <a href="https://commons.wikimedia.org/wiki/File:Container_barge_on_Yangtze_(42499695210).jpg">Ảnh gốc</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li>Bãi container tại Singapore, ảnh của CHUTTERSNAP. <a href="https://commons.wikimedia.org/wiki/File:Container_terminal_from_above_(Unsplash).jpg">Ảnh gốc</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+          <li>Tàu MAERSK HANOI tại cảng Koper, ảnh của Petar Milošević. <a href="https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg">Ảnh gốc</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         </ul>
-        <p>Ảnh đã được giảm kích thước và hiển thị theo khung hình của trang.</p>
+        <p>Ảnh được điều chỉnh kích thước và cắt khung khi hiển thị.</p>
       </details>
+      <a href="#dau-trang" class="back">Về đầu trang <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </body>
