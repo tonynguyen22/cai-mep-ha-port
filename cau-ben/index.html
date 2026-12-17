@@ -4,106 +4,260 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>Mẫu A · Cầu bến | Cảng Cái Mép Hạ</title>
+  <title>Cảng Cái Mép Hạ · CMH</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="full_page.css">
-  <script defer src="motion.js"></script>
-  <script defer src="full_page.js"></script>
+  <link rel="stylesheet" href="2026-12-17_CMH_Cau_ben.css">
+  <script src="motion.js" defer></script>
+  <script src="2026-12-17_CMH_Cau_ben.js" defer></script>
+  <meta name="theme-color" content="#071b40">
 </head>
-<body class="page-a full-page" id="dau-trang">
+<body id="dau-trang">
   <a class="skip" href="#noi-dung">Đến nội dung chính</a>
-  <header class="site-header">
-    <div class="frame mast">
-      <a class="brand" href="#dau-trang" aria-label="Cái Mép Hạ, đầu trang"><i class="brandmark" aria-hidden="true"></i>Cái Mép Hạ</a>
-      <nav class="section-links" aria-label="Nội dung trang">
+  <header class="port-header">
+    <div class="frame header-row">
+      <a class="cmh" href="#dau-trang" aria-label="CMH · Cảng Cái Mép Hạ"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="port-nav" aria-label="Mở menu" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="port-nav" aria-label="Nội dung chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
         <a href="#dich-vu">Dịch vụ</a>
         <a href="#thiet-bi">Thiết bị</a>
-        <a href="#lo-hang">Lô hàng mẫu</a>
+        <a href="#khach-hang">Khách hàng</a>
+        <a href="#thong-bao">Thông báo</a>
+        <a class="contact-link" href="#lien-he">Liên hệ
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
       </nav>
-      <span class="browse">Bản minh họa</span>
     </div>
   </header>
+
   <main id="noi-dung">
-    <section class="frame berth" data-motion aria-labelledby="a-title">
-      <figure class="berth-photo"><img src="assets/cau_ben_koper.webp" width="1800" height="1349" fetchpriority="high" alt="Tàu container nằm dọc cầu bến dưới dãy cẩu bờ tại Koper."></figure>
-      <div class="berth-title">
-        <span class="hero-kicker">Cảng container</span>
-        <h1 id="a-title">Cái Mép Hạ</h1>
-        <p>Xếp dỡ, lưu bãi và giao nhận container.</p>
-        <a class="hero-link" href="#dich-vu">Khám phá dịch vụ <span aria-hidden="true">↓</span></a>
+    <section class="port-hero" data-motion aria-labelledby="port-heading">
+      <div class="panorama">
+        <img class="active" src="assets/2026-12-17_CMH_Cau_ben.webp" width="1962" height="801" fetchpriority="high" alt="Minh họa tàu container tại cầu bến lúc chạng vạng.">
+        <img src="assets/2026-12-17_CMH_Bai_cang.webp" width="1962" height="801" fetchpriority="low" aria-hidden="true" alt="Minh họa toàn cảnh bãi container bên sông.">
+        <img src="assets/2026-12-17_CMH_Van_tai.webp" width="1962" height="802" fetchpriority="low" aria-hidden="true" alt="Minh họa xe đầu kéo tại bãi container.">
       </div>
-      <small class="berth-caption">Ảnh minh họa · Koper, Slovenia</small>
-    </section>
-    <section class="frame service-section" id="dich-vu" aria-labelledby="a-services" data-motion>
-      <div data-tabs>
-        <div class="service-head">
-          <h2 id="a-services">Dịch vụ khai thác</h2>
-          <nav class="service-tabs" aria-label="Chọn dịch vụ" data-tablist>
-            <a href="#xep-do">Xếp dỡ</a><a href="#luu-bai">Lưu bãi</a><a href="#giao-nhan">Giao nhận</a>
-          </nav>
-        </div>
-        <div class="service-panels">
-          <article id="xep-do" class="service-panel">
-            <div class="service-copy"><h3>Tại cầu bến</h3><p>Cảng dỡ container nhập xuống bến và xếp container xuất lên tàu theo từng chuyến.</p></div>
-            <figure><img src="assets/can_cau.webp" width="1050" height="700" loading="lazy" alt="Nhìn từ trên cao xuống container đang được cẩu trong hầm tàu."><figcaption>Ảnh minh họa · Cẩu container</figcaption></figure>
-          </article>
-          <article id="luu-bai" class="service-panel">
-            <div class="service-copy"><h3>Trong bãi cảng</h3><p>Container được xếp theo lô chờ giao hoặc chờ chuyến tàu. Container lạnh có khu cắm điện riêng.</p></div>
-            <figure><img src="assets/bai_container.webp" width="1150" height="767" loading="lazy" alt="Các dãy container nhiều màu nhìn thẳng từ trên cao."><figcaption>Ảnh minh họa · Singapore</figcaption></figure>
-          </article>
-          <article id="giao-nhan" class="service-panel">
-            <div class="service-copy"><h3>Ở cổng và bến sà lan</h3><p>Cảng tiếp nhận và bàn giao container cho xe đầu kéo ở cổng hoặc sà lan tại bến.</p></div>
-            <figure><img src="assets/sa_lan_song.webp" width="1502" height="1000" loading="lazy" alt="Sà lan chở những hàng container trên sông."><figcaption>Ảnh minh họa · Sông Dương Tử</figcaption></figure>
-          </article>
-        </div>
+      <div class="frame hero-content">
+        <h1 id="port-heading"><span>Cảng container</span>Cái Mép Hạ</h1>
+        <a class="explore" href="#gioi-thieu">
+          <span class="round-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V21M4 13L12 21L20 13"/></svg></span>
+          Khám phá cảng
+        </a>
+      </div>
+      <div class="frame controls" role="group" aria-label="Ảnh minh họa cảng" hidden>
+        <button type="button" class="playback" aria-label="Tạm dừng trình chiếu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M6 4l13 8-13 8Z"/></svg>
+        </button>
+        <button type="button" class="slide-key" aria-label="Cầu bến" aria-pressed="true"></button>
+        <button type="button" class="slide-key" aria-label="Bãi cảng" aria-pressed="false"></button>
+        <button type="button" class="slide-key" aria-label="Xe đầu kéo" aria-pressed="false"></button>
       </div>
     </section>
-    <section class="equipment" id="thiet-bi" aria-labelledby="a-equipment" data-motion>
+
+    <nav class="shortcuts" aria-label="Tra cứu nhanh">
       <div class="frame">
-        <p class="eyebrow">Thiết bị khai thác</p>
-        <h2 id="a-equipment">Từ cầu bến đến bãi cảng</h2>
-        <ol class="equipment-list">
-          <li><h3>Cẩu bờ</h3><p>Nâng container từ tàu xuống cầu bến.</p></li>
-          <li><h3>Xe đầu kéo</h3><p>Chuyển container từ cầu bến vào bãi.</p></li>
-          <li><h3>Cẩu bãi</h3><p>Xếp container vào đúng ô lưu bãi.</p></li>
-        </ol>
+        <a href="#lich-tau">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="2"/><path d="M10 3v6M22 3v6M4 13h24M10 18h2m4 0h2m4 0h1M10 23h2m4 0h2"/></svg>
+          Lịch tàu
+        </a>
+        <a href="#tra-cuu">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 25H3V6h24v8M8 11v9m5-9v7m5-7v2m5-2v1"/><circle cx="21" cy="21" r="6"/><path d="m25.5 25.5 4 4"/></svg>
+          Tra cứu container
+        </a>
+        <a href="#bieu-phi">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M20 3H6v26h20V9Zm0 0v7h6M11 15h10m-10 5h10m-10 5h5"/></svg>
+          Biểu phí
+        </a>
+        <a href="#huong-dan">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8c-4-3-8-3-13-2v20c5-1 9-1 13 2 4-3 8-3 13-2V6c-5-1-9-1-13 2Zm0 0v20M7 12l5 1m-5 4 5 1m8-5 5-1m-5 6 5-1"/></svg>
+          Hướng dẫn giao nhận
+        </a>
+      </div>
+    </nav>
+
+    <section class="frame introduction" id="gioi-thieu" data-motion aria-labelledby="about-title">
+      <div class="intro-copy">
+        <h2 id="about-title">Về cảng</h2>
+        <p>Cảng Cái Mép Hạ nằm trong cụm cảng Cái Mép – Thị Vải, kết nối vận tải biển với đường bộ và đường thủy nội địa.</p>
+        <dl class="connections">
+          <div><dt>Đường bộ</dt><dd>Giao nhận tại cổng xe</dd></div>
+          <div><dt>Đường thủy</dt><dd>Trung chuyển bằng sà lan</dd></div>
+        </dl>
+      </div>
+      <figure class="aerial">
+        <img src="assets/cang_ven_song.webp" alt="Ảnh minh họa cầu bến và đường vào bãi tại Hamburg, Đức." width="1550" height="1015" loading="lazy">
+        <figcaption>Ảnh minh họa · Hamburg, Đức</figcaption>
+      </figure>
+    </section>
+
+    <section class="frame services" id="dich-vu" aria-labelledby="services-title" data-motion>
+      <h2 id="services-title">Dịch vụ cảng</h2>
+      <div class="services-grid">
+        <details name="service" id="xep-do">
+          <summary>
+            <span class="photo"><img loading="lazy" src="assets/can_cau.webp" width="1050" height="700" alt=""></span>
+            <span class="service-name">Xếp dỡ</span>
+          </summary>
+          <div class="description">
+            <p>Chuyển container giữa tàu và cầu bến.</p>
+            <details class="sample" id="lo-hang">
+              <summary>Lô minh họa · 24 container</summary>
+              <dl>
+                <div><dt>Khô có hàng</dt><dd>14</dd></div>
+                <div><dt>Lạnh có hàng</dt><dd>6</dd></div>
+                <div><dt>Rỗng</dt><dd>4</dd></div>
+              </dl>
+            </details>
+          </div>
+        </details>
+        <details name="service" id="luu-bai">
+          <summary>
+            <span class="photo"><img loading="lazy" src="assets/bai_container.webp" width="1150" height="767" alt=""></span>
+            <span class="service-name">Lưu bãi</span>
+          </summary>
+          <div class="description">
+            <p>Lưu container theo lô, với khu cấp điện riêng cho container lạnh.</p>
+          </div>
+        </details>
+        <details name="service" id="giao-nhan">
+          <summary>
+            <span class="photo"><img loading="lazy" src="assets/sa_lan_song.webp" width="1502" height="1000" alt=""></span>
+            <span class="service-name">Giao nhận</span>
+          </summary>
+          <div class="description">
+            <p>Giao và nhận container tại cổng xe hoặc bến sà lan.</p>
+          </div>
+        </details>
       </div>
     </section>
-    <section class="frame load-study" id="lo-hang" aria-labelledby="a-data" data-motion>
-      <div class="load-intro">
-        <p class="eyebrow">Số liệu minh họa</p>
-        <h2 id="a-data">Một lô hàng qua cảng</h2>
-        <p class="quantity"><b>24</b> container</p>
-      </div>
-      <div class="load-detail">
-        <div class="cargo-pictogram" aria-hidden="true">
-          <div><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i></div>
-          <div><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="dry"></i><i class="cold"></i><i class="cold"></i></div>
-          <div><i class="cold"></i><i class="cold"></i><i class="cold"></i><i class="cold"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div>
+
+    <section class="equipment-band" id="thiet-bi" aria-labelledby="equipment-title" data-motion>
+      <div class="frame">
+        <h2 id="equipment-title">Thiết bị khai thác</h2>
+        <div class="machine-grid">
+          <figure>
+            <svg class="machine" viewBox="0 0 320 164" aria-hidden="true">
+              <g class="drawing">
+                <path pathLength="1" d="M24 150H296M33 143H114M48 137H99"/>
+                <path pathLength="1" d="M39 58H277V65H39ZM45 65V73H57V65M78 58L167 14L261 58M164 36L106 58M172 36L219 58"/>
+                <path pathLength="1" d="M125 143V65M136 143V65M214 143V65M225 143V65M125 129H136M214 129H225"/>
+                <path pathLength="1" d="M136 114L169 65L214 114M136 93L157 65M214 93L183 65M146 58L163 10H173L190 58M163 10L159 58M173 10L177 58M168 10V4"/>
+                <path pathLength="1" d="M204 58V45H242V58M211 51H220M225 51H235M259 58V53H273V58"/>
+                <path pathLength="1" d="M61 65V72H88V65M68 72V96M82 72V96M54 96H96M63 96V100M87 96V100"/>
+                <path pathLength="1" d="M119 143H142M208 143H231"/>
+                <circle cx="124" cy="147" r="3"/><circle cx="137" cy="147" r="3"/>
+                <circle cx="213" cy="147" r="3"/><circle cx="226" cy="147" r="3"/>
+              </g>
+              <g class="box" transform="translate(52 100)">
+                <rect width="46" height="19"/><path d="M7 4V15M15 4V15M23 4V15M31 4V15M39 4V15"/>
+              </g>
+            </svg>
+            <figcaption>Cẩu bờ</figcaption>
+          </figure>
+          <figure>
+            <svg class="machine" viewBox="0 0 320 164" aria-hidden="true">
+              <g class="drawing">
+                <path pathLength="1" d="M24 150H296M30 140H49M277 140H290"/>
+                <path pathLength="1" d="M69 124H44V112L53 88H79L87 95V124H72M44 112H81M62 110L68 95H77V110M49 110L56 95H62L57 110Z"/>
+                <path pathLength="1" d="M43 124H95V130H168V137H124M51 137H42V132H51M73 137H98M89 104H95V124M42 119H49M78 118H74"/>
+                <path pathLength="1" d="M103 123H270V130H103ZM247 130H270V136H262M153 136H206M193 131V142H200M155 131V142H148M91 137V142H75"/>
+                <path pathLength="1" d="M210 140V134H261V140M127 131V136H140V131"/>
+                <circle cx="62" cy="141" r="9"/><circle cx="62" cy="141" r="3"/>
+                <circle cx="112" cy="141" r="9"/><circle cx="112" cy="141" r="3"/>
+                <circle cx="223" cy="142" r="8"/><circle cx="223" cy="142" r="2.5"/>
+                <circle cx="248" cy="142" r="8"/><circle cx="248" cy="142" r="2.5"/>
+              </g>
+              <g class="box" transform="translate(105 82)">
+                <rect width="163" height="37"/>
+                <path d="M9 5V32M19 5V32M29 5V32M39 5V32M49 5V32M59 5V32M69 5V32M79 5V32M89 5V32M99 5V32M109 5V32M119 5V32M129 5V32M139 5V32M149 5V32"/>
+              </g>
+            </svg>
+            <figcaption>Xe đầu kéo</figcaption>
+          </figure>
+          <figure>
+            <svg class="machine" viewBox="0 0 320 164" aria-hidden="true">
+              <g class="drawing">
+                <path pathLength="1" d="M24 150H296M59 42H262V54H59ZM67 42V35H254V42M77 35V42M244 35V42M92 35V42M229 35V42"/>
+                <path pathLength="1" d="M71 54L60 134H75L88 54M249 54L260 134H245L232 54M82 92L116 54M238 92L204 54M73 96H82M238 96H247"/>
+                <path pathLength="1" d="M128 41V26H178V41M133 32H144M150 32H161M121 54V67H137V54M129 67V72M151 54V77M172 54V77M136 77H187"/>
+                <path pathLength="1" d="M53 134H81V139H53ZM239 134H267V139H239Z"/>
+                <circle cx="60" cy="144" r="5"/><circle cx="74" cy="144" r="5"/>
+                <circle cx="246" cy="144" r="5"/><circle cx="260" cy="144" r="5"/>
+                <path pathLength="1" d="M102 149V130H156V149M102 126V107H156V126ZM161 149V130H215V149M161 126V107H215V126Z"/>
+                <path pathLength="1" d="M111 112V121M119 112V121M169 112V121M177 112V121M111 135V144M119 135V144M169 135V144M177 135V144"/>
+              </g>
+              <g class="box" transform="translate(134 81)">
+                <rect width="55" height="19"/><path d="M7 4V15M15 4V15M23 4V15M31 4V15M39 4V15M47 4V15"/>
+              </g>
+            </svg>
+            <figcaption>Cẩu bãi</figcaption>
+          </figure>
         </div>
-        <dl class="cargo-legend"><div><dt><i class="dry"></i>Khô có hàng</dt><dd>14</dd></div><div><dt><i class="cold"></i>Lạnh có hàng</dt><dd>6</dd></div><div><dt><i class="empty"></i>Rỗng</dt><dd>4</dd></div></dl>
+      </div>
+    </section>
+    <section class="frame customer" id="khach-hang" data-motion aria-labelledby="customer-title">
+      <h2 id="customer-title">Hỗ trợ khách hàng</h2>
+      <div class="resources">
+        <details id="lich-tau" name="resource">
+          <summary>Lịch tàu</summary>
+          <p>Lịch tàu đến và rời bến đang được cập nhật.</p>
+        </details>
+        <details id="tra-cuu" name="resource">
+          <summary>Tra cứu container</summary>
+          <p>Chức năng tra cứu theo số container đang được cập nhật.</p>
+        </details>
+        <details id="bieu-phi" name="resource">
+          <summary>Biểu phí</summary>
+          <p>Biểu phí xếp dỡ, lưu bãi và giao nhận đang được cập nhật.</p>
+        </details>
+        <details id="huong-dan" name="resource">
+          <summary>Hướng dẫn giao nhận</summary>
+          <p>Quy trình nhận hàng, giao hàng và các biểu mẫu đang được cập nhật.</p>
+        </details>
+        <details id="an-toan" name="resource">
+          <summary>An toàn ra vào cảng</summary>
+          <p>Nội quy an toàn và hướng dẫn cho khách đến cảng đang được cập nhật.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="notice" id="thong-bao" aria-labelledby="notice-title">
+      <div class="frame">
+        <h2 id="notice-title">Thông báo</h2>
+        <p>Chưa có thông báo mới.</p>
       </div>
     </section>
   </main>
-  <footer class="end">
+
+  <footer class="port-footer" id="lien-he">
     <div class="frame">
-      <div class="end-main">
-        <div><a class="brand" href="#dau-trang"><i class="brandmark" aria-hidden="true"></i>Cái Mép Hạ</a><p>Bản thiết kế minh họa · Mẫu A</p></div>
+      <div class="contact">
+        <h2>Liên hệ</h2>
+        <dl>
+          <div><dt>Địa chỉ</dt><dd>Cái Mép – Thị Vải, Việt Nam</dd></div>
+          <div><dt>Điện thoại</dt><dd>Đang cập nhật</dd></div>
+          <div><dt>Email</dt><dd>Đang cập nhật</dd></div>
+        </dl>
       </div>
-      <div class="end-tools">
-        <details><summary>Nguồn ảnh</summary>
-          <p>Ảnh minh họa đã được thu nhỏ và cắt khung hiển thị.</p>
-          <ul>
-            <li><a href="https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg">Ảnh cầu bến Koper</a> · Petar Milošević · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
-            <li><a href="https://commons.wikimedia.org/wiki/File:Running_the_Container_Crane_(17242856240).jpg">Ảnh cẩu container</a> · Susanne Nilsson · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
-            <li><a href="https://commons.wikimedia.org/wiki/File:Container_terminal_from_above_(Unsplash).jpg">Ảnh bãi container Singapore</a> · CHUTTERSNAP · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
-            <li><a href="https://commons.wikimedia.org/wiki/File:Container_barge_on_Yangtze_(42499695210).jpg">Ảnh sà lan trên sông Dương Tử</a> · Hugh Llewelyn · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
-          </ul>
+      <div class="footer-row">
+        <a class="cmh" href="#dau-trang" aria-label="CMH · Đầu trang"></a>
+        <details class="sources">
+          <summary>Ảnh minh họa</summary>
+          <div>
+            <p>Ba ảnh đầu trang là hình minh họa tạo bằng AI. Các ảnh dưới đây đã được thu nhỏ và cắt khung.</p>
+            <ul>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Eurogate_and_Burchardkai_container_terminals_(view_from_the_southeast).jpg">Ảnh các bến cảng Hamburg</a> · Carsten Steger · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Running_the_Container_Crane_(17242856240).jpg">Ảnh cẩu container</a> · Susanne Nilsson · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Container_terminal_from_above_(Unsplash).jpg">Ảnh bãi container Singapore</a> · CHUTTERSNAP · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Container_barge_on_Yangtze_(42499695210).jpg">Ảnh sà lan trên sông Dương Tử</a> · Hugh Llewelyn · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+            </ul>
+          </div>
         </details>
-        <div class="end-actions">
-          <button class="replay" type="button" hidden><span aria-hidden="true">↻</span> Xem lại chuyển động</button>
-          <a href="#dau-trang">Đầu trang ↑</a>
-        </div>
+        <a class="round-arrow" href="#dau-trang" aria-label="Về đầu trang">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11L12 3L20 11"/></svg>
+        </a>
       </div>
     </div>
   </footer>
