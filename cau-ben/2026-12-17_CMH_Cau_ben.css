@@ -70,6 +70,52 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
 .contact-link:is(:hover,[aria-current]) { background: var(--cargo); color: var(--ink); }
 .contact-link:is(:hover,[aria-current]) svg { color: inherit; }
 .menu-toggle { display: none; }
+.header-row .cmh { margin-right: auto; }
+.languages {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-left: clamp(16px, 2vw, 38px);
+  margin-right: -8px;
+}
+.languages::before {
+  content: "";
+  width: 1px;
+  height: 22px;
+  margin-right: clamp(8px, 1.35vw, 23px);
+  background: #ffffff52;
+}
+.languages button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 3px;
+}
+.languages svg {
+  width: 26px;
+  stroke: none;
+  stroke-linecap: butt;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px #ffffff40, 0 1px 4px #06152b40;
+}
+.languages button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  width: 24px;
+  height: 2px;
+  background: var(--cargo);
+}
+.languages button:focus-visible { outline-color: var(--cargo); outline-offset: -2px; }
+@media (hover: hover) {
+  .languages button:hover { background: #ffffff19; }
+}
+:root:lang(zh) { font-family: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+:root:lang(zh) :is(h2, h1 span, .shortcuts a, .intro-copy p, .service-name, .resources summary) { letter-spacing: normal; }
+:root:lang(zh) :is(.intro-copy p, .description p, .resources p) { line-height: 1.8; }
+:root:lang(en) .connections div { flex-wrap: wrap; gap: 4px 14px; }
 
 .port-hero {
   position: relative;
@@ -346,7 +392,7 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
   .controls { bottom: 18px; }
   .contact dl { gap: 17px; }
   .connections div { flex-wrap: wrap; gap: 4px 8px; }
-  .sample dl { display: grid; gap: 5px; }
+  .sample dl { flex-direction: column; gap: 5px; }
   .sample dl div { display: flex; align-items: baseline; justify-content: space-between; }
   .sample dd { font-size: 17px; }
 }
@@ -361,9 +407,21 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
   .contact dl div { display: grid; grid-template-columns: 120px 1fr; }
   .contact dd { margin-top: 0; }
 }
+@media (min-width: 740px) and (max-width: 950px) {
+  #port-nav { font-size: 13px; gap: clamp(12px, 1.7vw, 16px); }
+  #port-nav .contact-link { padding: 11px 10px; }
+  #port-nav .contact-link svg { display: none; }
+  .languages { margin-left: 10px; }
+  .languages::before { display: none; }
+  .languages button { width: 38px; }
+  .languages svg { width: 23px; }
+}
 @media (max-width: 739px) {
   :root { --mast: 64px; --margin: 5.3vw; --spacing: 42px; }
-  .menu-toggle { width: 44px; height: 44px; margin-right: -9px; display: grid; align-content: center; gap: 7px; justify-content: center; }
+  .languages { margin-left: 10px; }
+  .languages::before { margin-right: 9px; }
+  .languages svg { width: 24px; }
+  .menu-toggle { width: 44px; height: 44px; margin-right: 0; display: grid; align-content: center; gap: 7px; justify-content: center; }
   .menu-toggle span { background: white; width: 26px; height: 2px; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
@@ -414,6 +472,9 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
   .services-grid { grid-template-columns: 1fr; gap: 28px; }
   .photo img { aspect-ratio: 1.9; }
   .sample dl { font-size: 13px; }
+  :root:lang(en) .sample dl { flex-direction: column; gap: 4px; }
+  :root:lang(en) .sample dl div { display: flex; align-items: baseline; justify-content: space-between; }
+  :root:lang(en) .sample dd { font-size: 17px; }
   .machine-grid { grid-template-columns: 1fr; gap: 10px; }
   .machine-grid figure {
     display: flex;
@@ -443,10 +504,13 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
   h1 span { font-size: 15px; margin-bottom: 7px; }
   .explore { font-size: 14px; margin-top: 13px; }
   .controls { bottom: 3px; }
-  .shortcuts a { padding-block: 10px; min-height: 75px; gap: 5px; }
+  .shortcuts a { padding-block: 10px; min-height: 75px; gap: 5px; text-align: center; }
   .shortcuts svg { width: 24px; }
 }
 @media (max-width: 360px) {
+  .languages { margin-left: 2px; }
+  .languages::before { margin-right: 4px; }
+  .languages button { width: 39px; }
   .connections { font-size: 13px; }
   .contact dl div { grid-template-columns: 36% 1fr; }
   .shortcuts a { letter-spacing: -.035em; }
