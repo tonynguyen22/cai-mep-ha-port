@@ -8,8 +8,8 @@
   --ink: #071b40;
   --accent: #926320;
   --cargo: #e9c881;
-  --mark: url("assets/2026-12-17_CMH_01_Cau_bo.webp");
-  --ratio: 2206 / 713;
+  --mark: url("assets/2026-12-21_CMH_09_Re_song.webp");
+  --ratio: 720 / 189;
   --mark-height: min(calc(var(--mast) - 18px), calc(clamp(116px, 11.5vw, 170px) / (var(--ratio))));
 }
 :root {
@@ -72,11 +72,12 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
 .menu-toggle { display: none; }
 .header-row .cmh { margin-right: auto; }
 .languages {
+  position: relative;
   display: flex;
   flex: none;
   align-items: center;
   margin-left: clamp(16px, 2vw, 38px);
-  margin-right: -8px;
+  margin-right: -6px;
 }
 .languages::before {
   content: "";
@@ -86,10 +87,10 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
   background: #ffffff52;
 }
 .languages button {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 54px;
   height: 44px;
   border-radius: 3px;
 }
@@ -100,13 +101,35 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
   border-radius: 2px;
   box-shadow: 0 0 0 1px #ffffff40, 0 1px 4px #06152b40;
 }
-.languages button[aria-pressed="true"]::after {
+.languages > button { gap: 9px; }
+.languages > button::after {
   content: "";
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.languages > button[aria-expanded="true"]::after {
+  color: var(--cargo);
+  transform: translateY(2px) rotate(225deg);
+}
+#language-options {
   position: absolute;
-  bottom: 5px;
-  width: 24px;
-  height: 2px;
-  background: var(--cargo);
+  top: calc(100% + 4px);
+  right: 0;
+  padding: 3px;
+  background: var(--ink);
+  border: 1px solid #ffffff38;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px #00143140;
+}
+#language-options button { width: 46px; }
+@media (prefers-reduced-motion: no-preference) {
+  #language-options { animation: show-flags .16s ease-out; }
+  @keyframes show-flags {
+    from { opacity: 0; transform: translateY(-5px); }
+  }
 }
 .languages button:focus-visible { outline-color: var(--cargo); outline-offset: -2px; }
 @media (hover: hover) {
@@ -413,7 +436,6 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
   #port-nav .contact-link svg { display: none; }
   .languages { margin-left: 10px; }
   .languages::before { display: none; }
-  .languages button { width: 38px; }
   .languages svg { width: 23px; }
 }
 @media (max-width: 739px) {
@@ -510,7 +532,6 @@ details[open] > summary .service-name, summary:hover .service-name { border-colo
 @media (max-width: 360px) {
   .languages { margin-left: 2px; }
   .languages::before { margin-right: 4px; }
-  .languages button { width: 39px; }
   .connections { font-size: 13px; }
   .contact dl div { grid-template-columns: 36% 1fr; }
   .shortcuts a { letter-spacing: -.035em; }

@@ -12,7 +12,9 @@
   let slide = 0;
 
   const languages = header.querySelector('.languages');
-  const flags = [...languages.querySelectorAll('button')];
+  const languageOptions = document.getElementById('language-options');
+  const flags = [...languageOptions.querySelectorAll('button')];
+  let currentFlag;
   const storageKey = 'cmh.language';
   const messages = {
     vi: {
@@ -199,6 +201,11 @@
     playback.setAttribute('aria-label', hero.classList.contains('paused') ? copy.resume : copy.pause);
   }
 
+  function showLanguages(open) {
+    currentFlag.setAttribute('aria-expanded', String(open));
+    languageOptions.hidden = !open;
+  }
+
   function setLanguage(language) {
     document.documentElement.lang = language;
     const copy = messages[language];
@@ -207,13 +214,27 @@
       if (attribute) element.setAttribute(attribute, value);
       else element.textContent = value;
     }
-    for (const flag of flags) flag.setAttribute('aria-pressed', String(flag.lang === language));
+
+    // Reuse each flag once, keeping the other two in their original tab order.
+    currentFlag?.removeAttribute('aria-controls');
+    currentFlag?.removeAttribute('aria-expanded');
+    currentFlag = flags.find(flag => flag.lang === language);
+    currentFlag.setAttribute('aria-controls', languageOptions.id);
+    languages.prepend(currentFlag);
+    languageOptions.replaceChildren(...flags.filter(flag => flag !== currentFlag));
+    showLanguages(false);
     updateControlLabels();
   }
 
   for (const flag of flags) {
     flag.addEventListener('click', () => {
+      if (flag === currentFlag) {
+        showLanguages(languageOptions.hidden);
+        return;
+      }
+
       setLanguage(flag.lang);
+      currentFlag.focus({ preventScroll: true });
       if (location.protocol !== 'file:') {
         const url = new URL(location.href);
         url.searchParams.set('lang', flag.lang === 'zh-Hans' ? 'zh' : flag.lang);
@@ -237,13 +258,21 @@
   toggle.hidden = false;
   toggle.addEventListener('click', () => menu(toggle.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('click', event => {
+    if (!languageOptions.hidden && !languages.contains(event.target)) showLanguages(false);
     if (toggle.getAttribute('aria-expanded') === 'true' && !toggle.contains(event.target)) menu(false);
+  });
+  languages.addEventListener('focusout', event => {
+    if (event.relatedTarget && !languages.contains(event.relatedTarget)) showLanguages(false);
   });
   header.addEventListener('focusout', event => {
     if (event.relatedTarget && !header.contains(event.relatedTarget)) menu(false);
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+    if (event.key !== 'Escape') return;
+    if (!languageOptions.hidden) {
+      showLanguages(false);
+      currentFlag.focus({ preventScroll: true });
+    } else if (toggle.getAttribute('aria-expanded') === 'true') {
       menu(false);
       toggle.focus();
     }
