@@ -55,6 +55,15 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
 :root[data-logo="cmitc-04"] {
   --mark: url("assets/2026-12-21_CMITC_04_Dinh_buom_chu_M.webp");
 }
+:root[data-logo="cmitc-06"] {
+  --mark: url("assets/2026-12-21_CMITC_06_Buom_doi_chu_I.webp");
+}
+:root[data-logo="cmitc-07"] {
+  --mark: url("assets/2026-12-21_CMITC_07_Buom_am_chu_M.webp");
+}
+:root[data-logo="cmitc-08"] {
+  --mark: url("assets/2026-12-21_CMITC_08_Buom_trong_chu_C.webp");
+}
 .cmh {
   display: block;
   height: var(--mark-height);
