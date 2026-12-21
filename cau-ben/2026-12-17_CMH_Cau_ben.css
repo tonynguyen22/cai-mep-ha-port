@@ -8,9 +8,6 @@
   --ink: #071b40;
   --accent: #926320;
   --cargo: #e9c881;
-  --mark: url("assets/2026-12-21_CMH_09_Re_song.webp");
-  --ratio: 720 / 189;
-  --mark-height: min(calc(var(--mast) - 18px), calc(clamp(116px, 11.5vw, 170px) / (var(--ratio))));
 }
 :root {
   font-family: "Inter", Arial, sans-serif;
@@ -55,8 +52,10 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
 :root[data-logo="cmitc-04"] {
   --mark: url("assets/2026-12-21_CMITC_04_Dinh_buom_chu_M.webp");
 }
-:root[data-logo="cmitc-06"] {
-  --mark: url("assets/2026-12-21_CMITC_06_Buom_doi_chu_I.webp");
+:root:not([data-logo]), :root[data-logo="cmitc-06"] {
+  --mark: url("assets/2026-12-21_CMITC_06_Dia_cau_Buom_doi_chu_I.webp");
+  --ratio: 1;
+  --mark-height: calc(var(--mast) - 6px);
 }
 :root[data-logo="cmitc-07"] {
   --mark: url("assets/2026-12-21_CMITC_07_Buom_am_chu_M.webp");

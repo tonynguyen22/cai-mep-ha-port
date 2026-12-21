@@ -24,9 +24,9 @@
       resume: "Tiếp tục trình chiếu"
     },
     en: {
-      pageTitle: "Cái Mép Hạ Container Terminal · CMH",
+      pageTitle: "Cái Mép Hạ Container Terminal · CMITC",
       skip: "Skip to content",
-      home: "CMH · Cái Mép Hạ Container Terminal",
+      home: "CMITC · Cái Mép Hạ Container Terminal",
       mainNav: "Main navigation",
       language: "Language",
       about: "About",
@@ -84,7 +84,7 @@
       phone: "Phone",
       updating: "To be confirmed",
       email: "Email",
-      footerLogo: "CMH · Back to top",
+      footerLogo: "CMITC · Back to top",
       credits: "Image credits",
       creditText: "The three header images are AI-generated illustrations. The following photos have been resized and cropped.",
       hamburg: "Hamburg container terminals",
@@ -98,9 +98,9 @@
       resume: "Resume slideshow"
     },
     'zh-Hans': {
-      pageTitle: "Cái Mép Hạ 集装箱码头 · CMH",
+      pageTitle: "Cái Mép Hạ 集装箱码头 · CMITC",
       skip: "跳至正文",
-      home: "CMH · Cái Mép Hạ 集装箱码头",
+      home: "CMITC · Cái Mép Hạ 集装箱码头",
       mainNav: "主导航",
       language: "语言选择",
       about: "简介",
@@ -158,7 +158,7 @@
       phone: "电话",
       updating: "待更新",
       email: "电子邮箱",
-      footerLogo: "CMH · 返回顶部",
+      footerLogo: "CMITC · 返回顶部",
       credits: "图片来源",
       creditText: "页首的三幅示意图由人工智能生成。以下照片经过缩放和裁剪。",
       hamburg: "汉堡港集装箱码头",
@@ -180,14 +180,6 @@
     messages.vi[key] = attribute ? element.getAttribute(attribute) : element.textContent;
     return { element, key, attribute };
   });
-
-  if (document.documentElement.dataset.logo?.startsWith('cmitc-')) {
-    for (const copy of Object.values(messages)) {
-      for (const key of ['pageTitle', 'home', 'footerLogo']) {
-        copy[key] = copy[key].replace('CMH', 'CMITC');
-      }
-    }
-  }
 
   function preferredLanguage() {
     const requested = new URLSearchParams(location.search).get('lang');
