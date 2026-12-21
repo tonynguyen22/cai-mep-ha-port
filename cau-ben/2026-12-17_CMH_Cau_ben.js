@@ -181,6 +181,14 @@
     return { element, key, attribute };
   });
 
+  if (document.documentElement.dataset.logo?.startsWith('cmitc-')) {
+    for (const copy of Object.values(messages)) {
+      for (const key of ['pageTitle', 'home', 'footerLogo']) {
+        copy[key] = copy[key].replace('CMH', 'CMITC');
+      }
+    }
+  }
+
   function preferredLanguage() {
     const requested = new URLSearchParams(location.search).get('lang');
     if (requested === 'zh' || requested === 'zh-CN') return 'zh-Hans';

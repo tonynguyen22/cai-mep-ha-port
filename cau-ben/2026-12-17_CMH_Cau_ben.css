@@ -45,6 +45,16 @@ summary:hover, .port-header a:hover, .shortcuts a:hover, .explore:hover { text-d
   border-bottom: 1px solid #ffffff38;
 }
 .port-header.solid, .port-header:has(.menu-toggle[aria-expanded="true"]) { background: var(--ink); }
+:root[data-logo^="cmitc-"] {
+  --ratio: 2 / 1;
+  --mark-height: calc(var(--mast) - 12px);
+}
+:root[data-logo="cmitc-01"] {
+  --mark: url("assets/2026-12-21_CMITC_01_Buom_chu_I.webp");
+}
+:root[data-logo="cmitc-04"] {
+  --mark: url("assets/2026-12-21_CMITC_04_Dinh_buom_chu_M.webp");
+}
 .cmh {
   display: block;
   height: var(--mark-height);

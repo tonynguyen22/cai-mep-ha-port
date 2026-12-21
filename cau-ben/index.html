@@ -5,10 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title data-i18n="pageTitle">Cảng Cái Mép Hạ · CMH</title>
+  <script>
+    const logo = new URLSearchParams(location.search).get('logo');
+    if (['cmitc-01', 'cmitc-04'].includes(logo)) {
+      document.documentElement.dataset.logo = logo;
+    }
+  </script>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="2026-12-17_CMH_Cau_ben.css?v=buom-09">
+  <link rel="stylesheet" href="2026-12-17_CMH_Cau_ben.css?v=cmitc-1">
   <script src="motion.js" defer></script>
-  <script src="2026-12-17_CMH_Cau_ben.js?v=lang-02" defer></script>
+  <script src="2026-12-17_CMH_Cau_ben.js?v=cmitc-1" defer></script>
   <meta name="theme-color" content="#071b40">
 </head>
 <body id="dau-trang">
